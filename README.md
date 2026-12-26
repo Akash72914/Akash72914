@@ -1,136 +1,70 @@
-###
-
-<h1 align="center">Hey 👋 I'm Akash</h1>
-
-###
-
-<h2 align="left">About me</h2>
-
-###
-
-<p align="left">💻 Computer Science & Engineering Graduate.<br>🚀 Passionate about Java & Backend Development – building scalable and efficient applications.<br>📚 Daily DSA Practice – solving problems to strengthen algorithms and problem-solving skills.<br>🌱 Always Learning – exploring new technologies, frameworks, and tools to improve coding and development expertise.<br>🛠️ Projects – experimenting with web development, backend services, and real-world applications to apply skills practically.</p>
-
-###
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=4000&pause=500&color=007BFF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+%7C+DSA+Enthusiast;Code.+Learn.+Build.+Repeat.&type=mono&repeat=true" alt="Typing Animation" />
+  <img src="./assets/hero.svg" width="100%" alt="Akash Yadav, Full Stack Developer. React and DSA enthusiast. Open to work." />
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="90%" />
+  <a href="https://portfolio-khaki-seven-31.vercel.app"><img src="./assets/link-portfolio.svg" height="44" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/akash-ydv/"><img src="./assets/link-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="mailto:akash72914@gmail.com"><img src="./assets/link-email.svg" height="44" alt="Email" /></a>
+  <a href="https://leetcode.com/u/AlgoWithAkash/"><img src="./assets/link-leetcode.svg" height="44" alt="LeetCode" /></a>
 </p>
 
+## About me
 
-###
----
-<h2 align="left">Contact with Me</h2>
-
-###
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/akash-ydv/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://mail.google.com/mail/u/0/#inbox" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo"  />
-  </a>
-  <a href="https://www.instagram.com/akashydv_3012/?hl=en" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
-  </a>
-  <a href="https://www.facebook.com/profile.php?id=100015558167320" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="facebook logo"  />
-  </a>
-</div>
-
-###
----
-
-###
-
-## ⚒ Skills & Tech Stack
-
-### 🖥️ Frontend
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/React.js-61DAFB?logo=react&logoColor=000&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white&style=for-the-badge" />
-</p>
-
----
-
-### ⚙️ Backend
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/REST_APIs-02569B?logo=swagger&logoColor=white&style=for-the-badge" />
-</p>
-
----
-
-### 🗄️ Databases
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white&style=for-the-badge" />
-</p>
-</p>
-
----
-
-### 🔧 Tools
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" />
-</p>
-
----
-
-### 💻 Programming Languages
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" />
-</p>
-
-###
----
-<!-- Pac-Man Fun GIF -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Pac-Man" width="500px"/>
-</p>
-
-###
----
-<h2 align="left">Contribution Snake</h2>
-
-###
-<img src="https://raw.githubusercontent.com/Akash72914/Akash72914/output/snake.svg" alt="Snake animation" />
-
-###
----
-<h2 align="left">GitHub Stats</h2>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Akash72914&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Akash72914&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=codeSTACKr&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=Akash72914&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-
----
-<h2 align="left">GitHub Trophies</h2>
-<img src="https://github-profile-trophy.vercel.app?username=Akash72914&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
-
----
-
-### 📊 3D Contribution Graph
+I'm a Computer Science & Engineering graduate and full stack developer. I like Java and backend development, and I build web applications that solve everyday problems, such as booking a doctor, sorting waste with AI and keeping a journal.
 
 <p align="center">
-  <img src="https://github.com/Akash72914/Akash72914/blob/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal showing my focus, Java and backend development, and my daily habits: DSA practice, exploring new frameworks and tools, and turning ideas into real-world projects." />
+</p>
+
+## Projects
+
+<p align="center">
+  <a href="https://github.com/Akash72914/Prescripto"><img src="./assets/project-prescripto.svg" width="412" alt="Prescripto: doctor appointment booking platform. React, Node.js, Express, MongoDB." /></a>
+  <a href="https://github.com/Akash72914/Ecobin_Project"><img src="./assets/project-ecobin.svg" width="412" alt="EcoBin: AI-powered waste classification. React, Spring Boot, TensorFlow." /></a>
+  <a href="https://github.com/Akash72914/Nightowl-Journal-app"><img src="./assets/project-nightowl.svg" width="412" alt="NightOwl: distraction-free journal app. Next.js, Prisma, PostgreSQL." /></a>
+  <a href="https://github.com/Akash72914/Sorting-Visualizer"><img src="./assets/project-sorting.svg" width="412" alt="Sorting Visualizer: sorting algorithms, step by step. JavaScript, HTML, CSS." /></a>
+</p>
+
+<p align="center">
+  <b>Try them live:</b>
+  <a href="https://prescripto-zeta-sage.vercel.app">Prescripto</a> &nbsp;·&nbsp;
+  <a href="https://ecobin-waste-tracker.netlify.app/">EcoBin</a> &nbsp;·&nbsp;
+  <a href="https://nightowl-journal-app-seven.vercel.app">NightOwl</a> &nbsp;·&nbsp;
+  <a href="https://akash72914.github.io/Sorting-Visualizer/">Sorting Visualizer</a>
+</p>
+
+## Tech stack
+
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS, Node.js, Express.js, REST APIs, Spring Boot, PostgreSQL, MongoDB, SQL, Prisma, Java, Python, C, TensorFlow, Git, GitHub, Docker, Postman, Jest, Cypress" />
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <img src="./assets/stats.svg" width="100%" alt="Contributions in the last 12 months, streaks, stars and top languages, updated daily" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Akash72914/Akash72914/output/snake.svg" width="100%" alt="A snake eating my contribution graph" />
+</p>
+
+<details>
+  <summary><b>See my year in 3D</b></summary>
+  <br />
+  <img src="https://raw.githubusercontent.com/Akash72914/Akash72914/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</details>
+
+## Let's talk
+
+I'm open to full stack roles, on-site in India or remote. The quickest way to reach me is [email](mailto:akash72914@gmail.com) or [LinkedIn](https://www.linkedin.com/in/akash-ydv/).
+
+<p align="center">
+  <a href="https://www.instagram.com/akashydv_3012/"><img src="./assets/link-instagram.svg" height="44" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/profile.php?id=100015558167320"><img src="./assets/link-facebook.svg" height="44" alt="Facebook" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/ticker.svg" width="100%" alt="Code. Learn. Build. Repeat." />
 </p>
